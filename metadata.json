@@ -1,0 +1,6 @@
+{
+  "name": "حراير — دار العبايات الفاخرة",
+  "description": "متجر حراير الإلكتروني للعبايات الفاخرة المصنوعة من الكريب الياباني والحرير الطبيعي بتصاميم عصرية راقية.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
